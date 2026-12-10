@@ -6,3 +6,5 @@ _site/
 data/ercot_spp.csv
 __pycache__/
 *.pyc
+/.quarto/
+**/*.quarto_ipynb
