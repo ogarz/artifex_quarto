@@ -4,3 +4,5 @@ _site/
 .DS_Store
 .env
 data/ercot_spp.csv
+__pycache__/
+*.pyc
