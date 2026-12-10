@@ -1,0 +1,6 @@
+.venv/
+.quarto/
+_site/
+.DS_Store
+.env
+data/ercot_spp.csv
